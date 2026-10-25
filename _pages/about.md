@@ -10,12 +10,21 @@ redirect_from:
 
 <section class="research-intro" aria-labelledby="research-title">
   <p class="eyebrow">Research · Shanghai Jiao Tong University</p>
-  <div class="research-heading">
-    <h1 id="research-title"><span>Spatial</span> <span>Intelligence</span></h1>
-    <div class="research-definitions">
-      <p><span>Neural Rendering</span><small>3D Gaussian Splatting</small></p>
-      <p><span>Spatial Agents</span><small>Vision-Language Models</small></p>
+  <div class="research-overview">
+    <div class="research-heading">
+      <h1 id="research-title"><span>Spatial</span> <span>Intelligence</span></h1>
+      <div class="research-definitions">
+        <p><span>Neural Rendering</span><small>3D Gaussian Splatting</small></p>
+        <p><span>Spatial Agents</span><small>Vision-Language Models</small></p>
+      </div>
     </div>
+    <figure class="research-cloud" data-research-cloud hidden>
+      <svg viewBox="0 0 360 200" role="img" aria-labelledby="research-cloud-title research-cloud-description">
+        <title id="research-cloud-title">Research keywords</title>
+        <desc id="research-cloud-description">Keyword frequency in public publication titles from the latest three years.</desc>
+      </svg>
+      <figcaption>Publication keywords</figcaption>
+    </figure>
   </div>
   <p>I am Zhihang Zhong (钟志航), an associate professor at the School of Artificial Intelligence, Shanghai Jiao Tong University, where I lead <a href="https://github.com/Visionary-Laboratory" target="_blank" rel="noopener noreferrer"><strong>Visionary Laboratory</strong> (空间多媒体实验室)</a>. Previously, I was a researcher at the Shanghai AI Laboratory.</p>
   <p>I received my PhD in Computer Science and ME in Precision Engineering from the University of Tokyo, and my BE in Mechatronics from Chu Kochen Honors College, Zhejiang University.</p>

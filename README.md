@@ -32,6 +32,7 @@ See more info at https://academicpages.github.io/
 运行环境使用 [mise](https://mise.en.dev/lang/ruby) 管理，Ruby 版本固定在 `mise.toml`。运行时安装到 `.local/`，Gem 依赖安装到 `vendor/bundle/`，均不提交到 Git。macOS 首次安装原生依赖需要 Command Line Tools（如未安装，运行 `xcode-select --install`）。无需修改系统 Ruby 或全局 shell 配置。
 
 - 首页内容：`_pages/about.md`；其他页面：`_pages/`。
+- 首页词云：`assets/js/research-cloud.js` 中维护研究关键词、同义写法、视觉层级及排版位置；仅统计最新论文年份及前两年（目前为 2024–2026）的公开标题，含预印本及折叠年份，不含注释条目，每篇对每个词最多计一次。一级突出 3DGS、Spatial、Agent、VLM，二级突出 Rendering、Avatar、Sports、Reconstruction、Efficiency、Photography，Motion、Interpolation、Diffusion 等为三级；字号优先表达研究重点，悬停篇数为真实标题统计。3DGS 合并 Gaussian/3DGS，Agent 合并 agent/agentic，VLM 合并 vision-language/VLM，Rendering 汇总 rendering、Gaussian/3DGS、NeRF 相关标题（每篇只计一次），Efficiency 合并 efficient/efficiency，Photography 合并 photography/photographic。窄屏保留一、二级词，完整频次保留在无障碍说明中。布局样式在 `assets/css/editorial.css`。
 - 导航：`_data/navigation.yml`；布局：`_layouts/`、`_includes/`；样式：`_sass/`。
 - 本地配置：`_config.dev.yml`（关闭统计和评论、使用本地地址）。修改任一 `_config*.yml` 后需要重启服务器。
 - 浏览器开发者工具可检查样式、网络请求和 JavaScript；构建错误会显示在启动服务的终端中。
