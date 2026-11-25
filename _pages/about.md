@@ -31,8 +31,8 @@ redirect_from:
 </section>
 
 <aside class="opportunities" aria-label="Research opportunities">
-  <p><strong>Join our research.</strong> We are looking for Master’s students, PhD students, interns and RAs.</p>
-  <details><summary>申请说明</summary><p lang="zh"><strong>硕博申请须提前至少半年联系并参加考核。27级常规招生名额已基本确定，已获创智等国智院名额的同学可另行联系；欢迎28级同学提前联系进组。</strong>邮件请注明申请类别及研究兴趣。</p><p lang="zh"><strong>实习可选 <a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">上海 AI Lab</a> 或 <a href="https://www.kiriengine.app/" target="_blank" rel="noopener noreferrer">Kiri Engine</a>。</strong></p></details>
+  <p><strong>Join our research.</strong> We are looking for Master’s and PhD students for 2028 entry, as well as interns and RAs.</p>
+  <details open><summary>申请说明</summary><p lang="zh"><strong>欢迎申请2028级硕士、博士，并提前联系进组。申请须提前至少半年联系并参加考核。</strong>邮件请注明申请类别及研究兴趣。</p><p lang="zh"><strong>实习可选 <a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">上海 AI Lab</a> 或 <a href="https://www.kiriengine.app/" target="_blank" rel="noopener noreferrer">Kiri Engine</a>。</strong></p></details>
   <p>Send your résumé to <a href="mailto:zhongzhihang@sjtu.edu.cn">zhongzhihang@sjtu.edu.cn</a>.</p>
 </aside>
 
