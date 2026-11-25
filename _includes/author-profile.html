@@ -107,6 +107,9 @@
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
       {% endif %}
+      {% if author.xiaohongshu %}
+        <li><a href="{{ author.xiaohongshu | escape }}" target="_blank" rel="noopener noreferrer"{% if author.xiaohongshu_id %} title="小红书号：{{ author.xiaohongshu_id | escape }}"{% endif %}><i class="fas fa-fw fa-book" aria-hidden="true"></i> RedNote</a></li>
+      {% endif %}
       {% if author.pubmed %}
         <li><a href="{{ author.pubmed }}"><i class="ai ai-pubmed-square ai-fw"></i> PubMed</a></li>
       {% endif %}
