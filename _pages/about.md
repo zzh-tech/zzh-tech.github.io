@@ -61,10 +61,10 @@ redirect_from:
   <li><time datetime="2025-11">2025.11</time><div>One paper (<strong class="news-award">Oral</strong>) is accepted to AAAI 2026.</div></li>
   <li><time datetime="2025-06">2025.06</time><div>Three papers are accepted to ICCV 2025.</div></li>
   <li><time datetime="2025-02">2025.02</time><div><a href="https://github.com/kaikai23/maskgaussian" target="_blank">MaskGaussian</a> is accepted to CVPR 2025.</div></li>
-  <li><time datetime="2024-08">2024.08</time><div>Our <a href="https://mp.weixin.qq.com/s/dEAAvAupqjAMHczwTUCkhQ?version=4.1.28.6010&platform=win&nwr_flag=1#wechat_redirect" target="_blank">SportsStrat (浦动) empowers the 2024 Paris Olympics</a>!</div></li>
+  <li><time datetime="2024-08">2024.08</time><div>Our <a href="https://mp.weixin.qq.com/s/dEAAvAupqjAMHczwTUCkhQ?version=4.1.28.6010&platform=win&nwr_flag=1#wechat_redirect" target="_blank">SportStrat (浦动) empowers the 2024 Paris Olympics</a>!</div></li>
   <li><time datetime="2024-07">2024.07</time><div>Glad to receive the 2023 <a href="https://en.wikipedia.org/wiki/Chinese_government_award_for_outstanding_self-financed_students_abroad" target="_blank">Chinese Government Award for Outstanding <br>Self-financed Students Abroad (Group B, Global Top 50)</a>!</div></li>
   <li><time datetime="2024-07">2024.07</time><div>Three papers (one <strong class="news-award">Oral</strong>) are accepted to ECCV 2024!</div></li>
-  <li><time datetime="2024-05">2024.05</time><div>We release <a href="https://mp.weixin.qq.com/s/uBUfvuF09WBMnN_Fm_Ss7w" target="_blank">SportsStrat (浦动) on CCTV5 in support of the 2024 Thomas & Uber Cups</a>!</div></li>
+  <li><time datetime="2024-05">2024.05</time><div>We release <a href="https://mp.weixin.qq.com/s/uBUfvuF09WBMnN_Fm_Ss7w" target="_blank">SportStrat (浦动) on CCTV5 in support of the 2024 Thomas & Uber Cups</a>!</div></li>
   <li><time datetime="2024-03">2024.03</time><div>Glad to receive the <a href="https://www.i.u-tokyo.ac.jp/news/topics/2024/202403192381.shtml" target="_blank">Dean's Award for Academic Achievement</a> from the UTokyo!</div></li>
   <li><time datetime="2024-02">2024.02</time><div>Two papers are accepted to CVPR 2024.</div></li>
   <li><time datetime="2023-12">2023.12</time><div>I give a talk at <a href="https://mp.weixin.qq.com/s/9kYeSrJze2Ah7snSqPFLPg" target="_blank"> OpenMMLab</a> about temporal super-resolution.</div></li>
@@ -104,9 +104,9 @@ redirect_from:
       <div class="project-caption"><h3>Visionary</h3><p>The World Model Carrier.</p></div>
       <div class="project-media"><img src="../images/visionary_teaser.png" alt="Visionary project overview" loading="lazy"/></div>
     </article>
-    <article class="project-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: SportsStrat">
-      <div class="project-caption"><h3>SportsStrat</h3><p>Spatial intelligence for sports analysis.</p></div>
-      <div class="project-media"><img src="../files/ai4sports/badminton_unity_demo.gif" alt="SportsStrat badminton analysis demonstration" loading="lazy"/></div>
+    <article class="project-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: SportStrat">
+      <div class="project-caption"><h3>SportStrat</h3><p>Spatial intelligence for sports analysis.</p></div>
+      <div class="project-media"><img src="../files/ai4sports/badminton_unity_demo.gif" alt="SportStrat badminton analysis demonstration" loading="lazy"/></div>
     </article>
   </div>
 <div class="carousel-side-nav" hidden>
@@ -117,7 +117,7 @@ redirect_from:
     <div class="carousel-dots" aria-label="Choose a project">
       <button type="button" data-slide="0" aria-label="Show Holi-Spatial" aria-current="true"><span></span></button>
       <button type="button" data-slide="1" aria-label="Show Visionary"><span></span></button>
-      <button type="button" data-slide="2" aria-label="Show SportsStrat"><span></span></button>
+      <button type="button" data-slide="2" aria-label="Show SportStrat"><span></span></button>
     </div>
     <div class="carousel-actions">
       <span class="carousel-count" aria-hidden="true">01 / 03</span>
