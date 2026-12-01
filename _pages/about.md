@@ -39,15 +39,16 @@ redirect_from:
 ## News
 
 <ul class="news-list">
+  <li><time datetime="2026-12">2026.12</time><div>Two papers are accepted to AAAI 2027.</div></li>
   <li><time datetime="2026-10">2026.10</time><div>I will serve as an Area Chair for ICML.</div></li>
   <li><time datetime="2026-09">2026.09</time><div>MaskGaussian++ is accepted to TPAMI!</div></li>
   <li><time datetime="2026-09">2026.09</time><div>Four papers (one <strong class="news-award">Spotlight</strong>) are accepted to NeurIPS 2026!</div></li>
   <li><time datetime="2026-09">2026.09</time><div>I will serve as an Area Chair for ICLR.</div></li>
-  <li><time datetime="2026-07">2026.07</time><div>I will serve as a Senior Program Committee member for AAAI.</div></li>
 </ul>
 <details class="news-archive">
 <summary><span class="news-expand-label">More news</span><span class="news-collapse-label">Less news</span></summary>
 <ul class="news-list">
+  <li><time datetime="2026-07">2026.07</time><div>I will serve as a Senior Program Committee member for AAAI.</div></li>
   <li><time datetime="2026-07">2026.07</time><div>Two papers are accepted to ACM MM 2026.</div></li>
   <li><time datetime="2026-06">2026.06</time><div>Two papers (one <strong class="news-award">Spotlight</strong>) are accepted to ECCV 2026!</div></li>
   <li><time datetime="2026-05">2026.05</time><div>We release <a href="https://visionary-laboratory.github.io/SpaceDG/" target="_blank">SpaceDG</a>, the first benchmark for Spatial Intelligence under visual degradations!</div></li>
@@ -133,6 +134,35 @@ redirect_from:
 <font size="+0.2">
 <sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup> denotes corresponding author
 </font>
+
+<details class="publication-year" open>
+<summary><span class="publication-year-label">2027</span></summary>
+<table class="publications-table">
+<tbody>
+<tr>
+      <td class="publication-entry">
+        <b>SGA-INTERACT: A 3D Skeleton-based Benchmark for Group Activity Understanding in Modern Basketball Tactic</b>
+      <br>
+      <span class="publication-author">Yuchen Yang,</span> <span class="publication-author">Wei Wang,</span> <span class="publication-author">Yifei Liu,</span> <span class="publication-author">Linfeng Dong,</span> <span class="publication-author">Hao Wu,</span> <span class="publication-author">Mingxin Zhang,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong>,</span> <span class="publication-author">Xiao Sun<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></span>
+      <br>
+      <em><a class="publication-venue" href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI</a></em>, 2027 <br>
+      <a href="https://arxiv.org/abs/2503.06522" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://github.com/Charrrrrlie/SGA-INTERACT?tab=readme-ov-file" target="_blank" rel="noopener noreferrer">code</a>
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>DA-NBV: A Direction-Aware Next-Best-View Planner for Efficient 3D Reconstruction of Ships at Sea</b>
+      <br>
+      <span class="publication-author">Jiaming Chen,</span> <span class="publication-author">Juntao Yang,</span> <span class="publication-author">Zhentao Zou,</span> <span class="publication-author">Qi Ming,</span> <span class="publication-author">Yi Yu,</span> <span class="publication-author"><strong>Zhihang Zhong</strong>,</span> <span class="publication-author">Xue Yang,</span> <span class="publication-author">Xue Jiang,</span> <span class="publication-author">Yue Zhou</span>
+      <br>
+      <em><a class="publication-venue" href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">AAAI</a></em>, 2027
+    </td>
+  </tr>
+</tbody>
+</table>
+</details>
 
 <details class="publication-year" open>
 <summary><span class="publication-year-label">2026</span></summary>
@@ -537,24 +567,11 @@ redirect_from:
   </tr>
   -->
 
-<!--
-  <tr>
-      <td class="publication-entry">
-        <b>SGA-INTERACT: A 3D Skeleton-based Benchmark for Group Activity Understanding in Modern Basketball Tactic</b>
-      <br>
-      <span class="publication-author">Yuchen Yang,</span> <span class="publication-author">Wei Wang,</span> <span class="publication-author">Yifei Liu,</span> <span class="publication-author">Linfeng Dong,</span> <span class="publication-author">Hao Wu,</span> <span class="publication-author">Mingxin Zhang,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong>,</span> <span class="publication-author">Xiao Sun<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></span>
-      <br>
-      <em>arxiv</em>, 2025 <br>
-      <a href="https://arxiv.org/abs/2503.06522" target="_blank">arXiv</a> /
-      <a href="https://github.com/Charrrrrlie/SGA-INTERACT?tab=readme-ov-file" target="_blank">code</a>
-    </td>
-  </tr>
-  -->
 </tbody>
 </table>
 </details>
 
-<details class="publication-year" open>
+<details class="publication-year">
 <summary><span class="publication-year-label">2024</span></summary>
 <table class="publications-table">
 <tbody>
