@@ -39,15 +39,17 @@ redirect_from:
 ## News
 
 <ul class="news-list">
+  <li><time datetime="2026-12">2026.12</time><div>Six papers are accepted to ICLR 2027!</div></li>
+  <li><time datetime="2026-12">2026.12</time><div>I will serve as an Area Chair for ACM MM.</div></li>
   <li><time datetime="2026-12">2026.12</time><div>Two papers are accepted to AAAI 2027.</div></li>
   <li><time datetime="2026-10">2026.10</time><div>I will serve as an Area Chair for ICML.</div></li>
   <li><time datetime="2026-09">2026.09</time><div>MaskGaussian++ is accepted to TPAMI!</div></li>
-  <li><time datetime="2026-09">2026.09</time><div>Four papers (one <strong class="news-award">Spotlight</strong>) are accepted to NeurIPS 2026!</div></li>
-  <li><time datetime="2026-09">2026.09</time><div>I will serve as an Area Chair for ICLR.</div></li>
 </ul>
 <details class="news-archive">
 <summary><span class="news-expand-label">More news</span><span class="news-collapse-label">Less news</span></summary>
 <ul class="news-list">
+  <li><time datetime="2026-09">2026.09</time><div>Four papers (one <strong class="news-award">Spotlight</strong>) are accepted to NeurIPS 2026!</div></li>
+  <li><time datetime="2026-09">2026.09</time><div>I will serve as an Area Chair for ICLR.</div></li>
   <li><time datetime="2026-07">2026.07</time><div>I will serve as a Senior Program Committee member for AAAI.</div></li>
   <li><time datetime="2026-07">2026.07</time><div>Two papers are accepted to ACM MM 2026.</div></li>
   <li><time datetime="2026-06">2026.06</time><div>Two papers (one <strong class="news-award">Spotlight</strong>) are accepted to ECCV 2026!</div></li>
@@ -139,6 +141,75 @@ redirect_from:
 <summary><span class="publication-year-label">2027</span></summary>
 <table class="publications-table">
 <tbody>
+<tr>
+      <td class="publication-entry">
+        <b>FilmFlow: Agentic System for 3D Virtual Film Cinematography</b>
+      <br>
+      <span class="publication-author">Yiming Zhang,</span> <span class="publication-author">Jiarui Guo,</span> <span class="publication-author">Haojia Wei,</span> <span class="publication-author">Yifei Liu,</span> <span class="publication-author">Yifan Yang,</span> <span class="publication-author">Hongjie Zhang,</span> <span class="publication-author">Xue Yang,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong></span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027 <br>
+      <a href="https://visionary-laboratory.github.io/Filmflow/" target="_blank" rel="noopener noreferrer">project</a> /
+      <a href="https://arxiv.org/abs/2610.30753" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://github.com/Visionary-Laboratory/Filmflow" target="_blank" rel="noopener noreferrer">code</a>
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>AvatarPilot: Learning a Camera Policy for Active 4D Human Avatar Reconstruction</b>
+      <br>
+      <span class="publication-author">Wangze Xu,</span> <span class="publication-author">Xiao Chen,</span> <span class="publication-author">Chu Zhou,</span> <span class="publication-author">Yue Zhou,</span> <span class="publication-author">Xue Yang,</span> <span class="publication-author">Imari Sato,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong></span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>SpaceDG: Benchmarking Spatial Intelligence under Visual Degradation</b>
+      <br>
+      <span class="publication-author">Xiaolong Zhou,</span> <span class="publication-author">Yifei Liu,</span> <span class="publication-author">Ziyang Gong,</span> <span class="publication-author">Jiarui Li,</span> <span class="publication-author">Qiyue Zhao,</span> <span class="publication-author">Muyao Niu,</span> <span class="publication-author">Yuanyuan Gao,</span> <span class="publication-author">Le Ma,</span> <span class="publication-author">Xue Yang,</span> <span class="publication-author">Hongjie Zhang,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong></span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027 <br>
+      <a href="https://visionary-laboratory.github.io/SpaceDG/" target="_blank" rel="noopener noreferrer">project</a> /
+      <a href="https://arxiv.org/abs/2605.22536" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://github.com/Visionary-Laboratory/SpaceDG" target="_blank" rel="noopener noreferrer">code</a>
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>V-ICAL Bench: Evaluating Video In-Context Learning for Multimodal Agents in Interactive Environments</b>
+      <br>
+      <span class="publication-author">Ziqian Fan,</span> <span class="publication-author">Shibo Xu,</span> <span class="publication-author">Junjie Li,</span> <span class="publication-author">Xiangyu Zhao,</span> <span class="publication-author">Shengyuan Ding,</span> <span class="publication-author">Yifan Yang,</span> <span class="publication-author">Zhenjie Yang,</span> <span class="publication-author">Haodong Duan,</span> <span class="publication-author">Yue Zhou,</span> <span class="publication-author"><strong>Zhihang Zhong</strong>,</span> <span class="publication-author">Xue Yang</span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>Moment-Video: Diagnosing Temporal Fidelity of Video MLLMs on Momentary Visual Events</b>
+      <br>
+      <span class="publication-author">Xiaolin Liu,</span> <span class="publication-author">Yilun Zhu,</span> <span class="publication-author">Xiangyu Zhao,</span> <span class="publication-author">Xuehui Wang,</span> <span class="publication-author">Yan Li,</span> <span class="publication-author">Xin Li,</span> <span class="publication-author">Kai Wang,</span> <span class="publication-author">Haoyu Cao,</span> <span class="publication-author">Shaofeng Zhang,</span> <span class="publication-author">Xu Yang,</span> <span class="publication-author"><strong>Zhihang Zhong</strong>,</span> <span class="publication-author">Xue Yang</span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027 <br>
+      <a href="https://moment-video.netlify.app/" target="_blank" rel="noopener noreferrer">project</a> /
+      <a href="https://arxiv.org/abs/2606.02522" target="_blank" rel="noopener noreferrer">arXiv</a> /
+      <a href="https://github.com/VisionXLab/Moment-Video" target="_blank" rel="noopener noreferrer">code</a>
+    </td>
+  </tr>
+
+<tr>
+      <td class="publication-entry">
+        <b>TextReVision: Benchmarking Image Text Editing towards Intent Fidelity with Gate-and-Craft Evaluation</b>
+      <br>
+      <span class="publication-author">Danni Yang,</span> <span class="publication-author">Baoxiang Du,</span> <span class="publication-author">Erfei Cui,</span> <span class="publication-author">Guanzhou Chen,</span> <span class="publication-author">Jincheng Liao,</span> <span class="publication-author">Sitao Chen,</span> <span class="publication-author">Jinhui Yin,</span> <span class="publication-author">Liangliang Zhao,</span> <span class="publication-author">Qi Chen,</span> <span class="publication-author">Zhipeng Qian,</span> <span class="publication-author">Qi Wei,</span> <span class="publication-author">Tianyi Zhang,</span> <span class="publication-author">Yiqun Kou,</span> <span class="publication-author">Junying Wang,</span> <span class="publication-author">Qianli Ma,</span> <span class="publication-author">Jinlu Zhang,</span> <span class="publication-author">Jiayi Ji,</span> <span class="publication-author">Xiaoshuai Sun,</span> <span class="publication-author"><strong>Zhihang Zhong</strong>,</span> <span class="publication-author">Kai Chen,</span> <span class="publication-author">Lei Yang,</span> <span class="publication-author">Bowen Zhou,</span> <span class="publication-author">Hongjie Zhang</span>
+      <br>
+      <em><a class="publication-venue" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a></em>, 2027
+    </td>
+  </tr>
+
 <tr>
       <td class="publication-entry">
         <b>SGA-INTERACT: A 3D Skeleton-based Benchmark for Group Activity Understanding in Modern Basketball Tactic</b>
@@ -279,20 +350,7 @@ redirect_from:
   </tr>
   -->
 
-<!--
-  <tr>
-      <td class="publication-entry">
-        <b>Moment-Video: Diagnosing Temporal Fidelity of Video MLLMs on Momentary Visual Events</b>
-      <br>
-      <span class="publication-author">Xiaolin Liu,</span> <span class="publication-author">Yilun Zhu,</span> <span class="publication-author">Xiangyu Zhao,</span> <span class="publication-author">Xuehui Wang,</span> <span class="publication-author">Yan Li,</span> <span class="publication-author">Xin Li,</span> <span class="publication-author">Haoyu Cao,</span> <span class="publication-author">Xing Sun,</span> <span class="publication-author">Shaofeng Zhang,</span> <span class="publication-author">Xu Yang,</span> <span class="publication-author"><strong>Zhihang Zhong</strong>,</span> <span class="publication-author">Xue Yang</span>
-      <br>
-      <em>arXiv</em>, 2026<br>
-      <a href="https://moment-video.netlify.app/" target="_blank">project</a> /
-      <a href="https://arxiv.org/abs/2606.02522" target="_blank">arXiv</a> /
-      <a href="https://github.com/VisionXLab/Moment-Video" target="_blank">code</a>
-    </td>
-  </tr>
-  -->
+
 
 <tr>
       <td class="publication-entry">
@@ -318,18 +376,7 @@ redirect_from:
     </td>
   </tr>
 
-<tr>
-      <td class="publication-entry">
-        <b>SpaceDG: Benchmarking Spatial Intelligence under Visual Degradation</b>
-      <br>
-      <span class="publication-author">Xiaolong Zhou,</span> <span class="publication-author">Yifei Liu,</span> <span class="publication-author">Ziyang Gong,</span> <span class="publication-author">Jiarui Li,</span> <span class="publication-author">Qiyue Zhao,</span> <span class="publication-author">Muyao Niu,</span> <span class="publication-author">Yuanyuan Gao,</span> <span class="publication-author">Le Ma,</span> <span class="publication-author">Xue Yang,</span> <span class="publication-author">Hongjie Zhang,</span> <span class="publication-author"><strong>Zhihang Zhong<sup class="corresponding-author" role="img" aria-label="Corresponding author" title="Corresponding author"><i class="fas fa-envelope" aria-hidden="true"></i></sup></strong></span>
-      <br>
-      <em>arXiv</em>, 2026<br>
-      <a href="https://visionary-laboratory.github.io/SpaceDG/" target="_blank">project</a> /
-      <a href="https://arxiv.org/abs/2605.22536" target="_blank">arXiv</a> /
-      <a href="https://github.com/Visionary-Laboratory/SpaceDG" target="_blank">code</a>
-    </td>
-  </tr>
+
 
 <tr>
       <td class="publication-entry">
