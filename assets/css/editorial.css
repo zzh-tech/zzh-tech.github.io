@@ -35,8 +35,7 @@
 .editorial-home .page__content { font-size: 16px; }
 .editorial-home .page__content p { margin: 0 0 14px; }
 .editorial-home .page__content h1 { font: normal 48px/1.1 Georgia, "Times New Roman", serif; letter-spacing: -1.8px; margin: 12px 0 16px; }
-.editorial-home .page__content .eyebrow { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #72787b; margin-bottom: 0; }
-.editorial-home .research-intro > p:not(.eyebrow) { font-size: 16px; color: #48535c; }
+.editorial-home .research-intro > p { font-size: 16px; color: #48535c; }
 .editorial-home .research-intro { container: research-intro / inline-size; }
 .editorial-home .research-overview { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; column-gap: clamp(10px, 2.5cqi, 24px); margin: 12px 0 24px; }
 .editorial-home .research-overview:has(.research-cloud:not([hidden])) { grid-template-columns: minmax(0, 1fr) clamp(84px, 28cqi, 240px); }
@@ -46,19 +45,23 @@
 .editorial-home .research-cloud svg { display: block; width: 100%; height: auto; max-height: 146px; overflow: visible; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
 .editorial-home .research-cloud text { cursor: default; }
 .editorial-home .research-cloud figcaption { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.editorial-home #research-title, .editorial-home .research-definitions { display: grid; grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr); column-gap: clamp(10px, 2cqi, 20px); width: 100%; max-width: 460px; }
+.editorial-home #research-title, .editorial-home .research-definitions { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); column-gap: clamp(18px, 3cqi, 28px); width: 100%; max-width: 480px; }
 .editorial-home #research-title { grid-column: 1; grid-row: 1; margin: 0; }
 .editorial-home .research-overview:has(.research-cloud:not([hidden])) #research-title { font-size: clamp(20px, 7.8cqi, 56px); letter-spacing: -.045em; white-space: nowrap; }
 .editorial-home .research-definitions { grid-column: 1; grid-row: 2; }
 .editorial-home #research-title > span { padding-bottom: 12px; border-bottom: 1px solid #c0c9cc; }
 .editorial-home .research-definitions > p { margin: 11px 0 0; line-height: 1.6; }
 .editorial-home .research-definitions span { display: block; color: #384f62; font-size: 15px; font-weight: 500; }
-.editorial-home .research-definitions small { display: block; color: #68747c; font-size: 13px; margin-top: 2px; }
+.editorial-home .research-definitions small { display: block; color: #68747c; font-size: 13px; margin-top: 2px; white-space: nowrap; }
 @container research-intro (max-width: 430px) {
-  .editorial-home #research-title { column-gap: 10px; }
+  .editorial-home #research-title { column-gap: 18px; }
   .editorial-home .research-cloud { grid-row: 1; }
   .editorial-home .research-cloud figcaption { display: none; }
-  .editorial-home .research-definitions { grid-column: 1 / -1; }
+  .editorial-home .research-definitions { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; column-gap: 18px; }
+  .editorial-home .research-definitions small { font-size: clamp(11px, 3.4cqi, 12px); }
+}
+@container research-intro (max-width: 340px) {
+  .editorial-home .research-overview:has(.research-cloud:not([hidden])) #research-title { font-size: clamp(16px, 6.9cqi, 23px); }
 }
 .editorial-home .opportunities { background: #f0f1ee; border-left: 2px solid #91a3ad; padding: 16px 20px; margin-top: 22px; font-size: 15px; }
 .editorial-home .opportunities p { margin-bottom: 8px; }
@@ -119,10 +122,8 @@
   .editorial-home .page__content h1 { font-size: 43px; }
 }
 @media (max-width: 480px) {
-  .editorial-home #research-title, .editorial-home .research-definitions { column-gap: 14px; }
   .editorial-home #research-title { font-size: clamp(29px, 8vw, 37px); letter-spacing: -1.3px; }
   .editorial-home .research-definitions span { font-size: 14px; }
-  .editorial-home .research-definitions small { font-size: 12px; }
   .editorial-home .news-list li { gap: 12px; grid-template-columns: 60px minmax(0, 1fr); }
   .editorial-home .opportunities { padding: 18px; overflow-wrap: anywhere; }
   .editorial-home .page__content h1 { font-size: 37px; }

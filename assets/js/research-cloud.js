@@ -20,26 +20,27 @@
   // Display names group title aliases; visual tiers express the research
   // priorities, while the tooltip retains the actual number of matching papers.
   var topics = [
-    ['3DGS', /\bgaussian\b|\b3dgs\b/i, 1],
+    ['Code', /\bcode\b|\bcoding\b|\bprogramming\b/i, 1, true],
     ['Spatial', /\bspatial\b/i, 1],
     ['Agent', /\bagents?\b|\bagentic\b/i, 1],
     ['VLM', /\bvision-language\b|\bvlms?\b/i, 1],
+    ['Efficiency', /\befficien(?:t|cy)\b/i, 1],
+    ['3DGS', /\bgaussian\b|\b3dgs\b/i, 1],
+    ['Active', /\bactive\b/i, 2],
     ['Sports', /\bsports\b/i, 2],
     ['Reconstruction', /\breconstruction\b/i, 2],
     ['Rendering', /\brender(?:ing)?\b|\bgaussian\b|\b3dgs\b|\bnerf\b/i, 2],
     ['Avatar', /\bavatars?\b/i, 2],
-    ['Efficiency', /\befficien(?:t|cy)\b/i, 2],
     ['Photography', /\bphotograph(?:y|ic)\b/i, 2],
     ['Motion', /\bmotion\b/i, 3],
     ['Diffusion', /\bdiffusion\b/i, 3],
-    ['Interpolation', /\bframe interpolation\b/i, 3],
+    ['Restoration', /\brestoration\b|\bframe interpolation\b|\bdeblurring\b/i, 3],
     ['Reasoning', /\breasoning\b/i, 3],
-    ['Deblurring', /\bdeblurring\b/i, 3],
     ['NeRF', /\bnerf\b/i, 3]
   ];
   var words = topics.map(function (topic) {
-    return { label: topic[0], tier: topic[2], count: titles.filter(function (title) { return topic[1].test(title); }).length };
-  }).filter(function (word) { return word.count > 0; });
+    return { label: topic[0], tier: topic[2], pinned: Boolean(topic[3]), count: titles.filter(function (title) { return topic[1].test(title); }).length };
+  }).filter(function (word) { return word.count > 0 || word.pinned; });
   if (!words.length) return;
 
   var svg = figure.querySelector('svg');
@@ -51,36 +52,46 @@
   figure.querySelector('svg > title').textContent = 'Research keywords · ' + yearRange;
   var visibleCount;
 
-  // Closely packed, staggered slots preserve the silhouette without collisions.
-  // Coordinates are [center x, center y, width, height, optional rotation].
+  // Staggered rows form a compact silhouette. Pack the measured text widths
+  // after sizing so shorter labels and absent topics do not leave wide gaps.
+  // All labels stay horizontal; coordinates are [center x, center y, maximum width, height].
   var positions = {
-    '3DGS': [109, 133, 205, 66],
-    'Spatial': [122, 70, 190, 50],
-    'Agent': [266, 132, 132, 58],
-    'VLM': [256, 70, 124, 50],
-    'Rendering': [110, 22, 150, 32],
-    'Avatar': [266, 24, 90, 32],
-    'Reconstruction': [141, 187, 220, 30],
-    'Sports': [295, 188, 79, 30],
-    'Efficiency': [100, 220, 132, 30],
-    'Photography': [254, 220, 160, 30],
-    'Motion': [13, 67, 18, 54, -90],
-    'Interpolation': [144, 252, 142, 22],
-    'Diffusion': [264, 279, 100, 22],
-    'Reasoning': [274, 253, 100, 22],
-    'Deblurring': [121, 278, 92, 20],
-    'NeRF': [13, 194, 18, 46, -90]
+    'Code': [110, 110, 205, 48],
+    'Spatial': [115, 60, 190, 46],
+    'Agent': [265, 110, 132, 48],
+    'VLM': [260, 60, 124, 46],
+    'Efficiency': [245, 160, 220, 34],
+    'Active': [80, 202, 104, 28],
+    'Rendering': [110, 20, 150, 27],
+    'Avatar': [205, 20, 90, 27],
+    'Reconstruction': [225, 202, 220, 26],
+    'Sports': [85, 234, 84, 26],
+    '3DGS': [85, 160, 140, 46],
+    'Photography': [230, 234, 180, 26],
+    'Motion': [65, 263, 70, 20],
+    'Restoration': [160, 263, 128, 20],
+    'Diffusion': [255, 263, 100, 20],
+    'Reasoning': [290, 20, 90, 18],
+    'NeRF': [315, 263, 46, 18]
   };
-  var maxCount = Math.max.apply(null, words.map(function (word) { return word.count; }));
+  var rows = [
+    { labels: ['Rendering', 'Avatar', 'Reasoning'], center: 162 },
+    { labels: ['Spatial', 'VLM'], center: 158 },
+    { labels: ['Code', 'Agent'], center: 172 },
+    { labels: ['3DGS', 'Efficiency'], center: 166 },
+    { labels: ['Active', 'Reconstruction'], center: 174 },
+    { labels: ['Sports', 'Photography'], center: 168 },
+    { labels: ['Motion', 'Restoration', 'Diffusion', 'NeRF'], center: 162 }
+  ];
+  var maxCount = Math.max(1, Math.max.apply(null, words.map(function (word) { return word.count; })));
 
   function draw(word) {
     var position = positions[word.label];
     var node = document.createElementNS(namespace, 'text');
     var prominence = word.count / maxCount;
     var size = word.tier === 1 ? 58 + 16 * prominence : word.tier === 2 ? 31 + 5 * prominence : 18 + 5 * prominence;
-    var rotation = position[4] || 0;
-    var width = rotation ? position[3] : position[2];
-    var height = rotation ? position[2] : position[3];
+    var width = position[2];
+    var height = position[3];
     node.textContent = word.label;
     node.setAttribute('font-size', size);
     node.setAttribute('font-weight', word.tier === 1 ? '750' : word.tier === 2 ? '550' : '450');
@@ -96,11 +107,29 @@
     box = node.getBBox();
     node.setAttribute('x', (-box.x - box.width / 2).toFixed(2));
     node.setAttribute('y', (-box.y - box.height / 2).toFixed(2));
-    node.setAttribute('transform', 'translate(' + position[0] + ' ' + position[1] + ') rotate(' + rotation + ')');
+    node.setAttribute('transform', 'translate(' + position[0] + ' ' + position[1] + ')');
     var tooltip = document.createElementNS(namespace, 'title');
-    tooltip.textContent = word.label + ' · ' + word.count + (word.label === 'Rendering' ? ' related titles' : word.count === 1 ? ' paper' : ' papers') + ' · ' + yearRange;
+    tooltip.textContent = word.label + ' · ' + word.count + (word.count === 1 ? ' matching title' : ' matching titles') + ' · ' + yearRange;
+    if (word.pinned) tooltip.textContent += ' (featured research direction)';
     if (word.label === 'Rendering') tooltip.textContent += ' (rendering, Gaussian / 3DGS, NeRF)';
+    if (word.label === 'Restoration') tooltip.textContent += ' (restoration, frame interpolation, deblurring)';
     node.appendChild(tooltip);
+  }
+
+  function packRows() {
+    rows.forEach(function (row) {
+      var nodes = row.labels.map(function (label) { return group.querySelector('[data-keyword="' + label + '"]'); }).filter(Boolean);
+      if (!nodes.length) return;
+      var gap = 8;
+      var width = nodes.reduce(function (sum, node) { return sum + node.getBBox().width; }, 0) + gap * (nodes.length - 1);
+      var cursor = row.center - width / 2;
+      nodes.forEach(function (node) {
+        var box = node.getBBox();
+        var center = cursor + box.width / 2;
+        node.setAttribute('transform', 'translate(' + center.toFixed(2) + ' ' + positions[node.getAttribute('data-keyword')][1] + ')');
+        cursor += box.width + gap;
+      });
+    });
   }
 
   function render() {
@@ -110,12 +139,13 @@
     visibleCount = nextCount;
     group.replaceChildren();
     displayWords.forEach(draw);
+    packRows();
     // Crop to the actual silhouette so hidden/absent terms leave no empty rim.
     var bounds = group.getBBox();
     svg.setAttribute('viewBox', [bounds.x - 8, bounds.y - 8, bounds.width + 16, bounds.height + 16].join(' '));
     figure.querySelector('desc').textContent = 'Number of public publication titles from ' + yearRange + ' mentioning each keyword (including preprints): ' + words.map(function (word) {
       return word.label + ': ' + word.count;
-    }).join('; ') + '. Commented-out publications are excluded. Visual emphasis follows research priorities; the counts are title frequencies. 3DGS groups Gaussian and 3DGS mentions; Agent includes agentic; VLM includes vision-language and VLM mentions; Rendering groups rendering, Gaussian/3DGS, and NeRF mentions; Efficiency includes efficient and efficiency; Photography includes photography and photographic.' + (displayWords.length < words.length ? ' Only the primary and secondary research topics are shown in this compact view.' : '');
+    }).join('; ') + '. Commented-out publications are excluded. Visual emphasis follows research priorities; the counts are title frequencies. Code is a featured research direction and remains visible even with no matching titles; its aliases are code, coding, and programming. 3DGS groups Gaussian and 3DGS mentions; Agent includes agentic; VLM includes vision-language and VLM mentions; Rendering groups rendering, Gaussian/3DGS, and NeRF mentions; Efficiency includes efficient and efficiency; Photography includes photography and photographic; Restoration groups restoration, frame interpolation, and deblurring.' + (displayWords.length < words.length ? ' Only the primary and secondary research topics are shown in this compact view.' : '');
   }
 
   function start() {

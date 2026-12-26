@@ -1,7 +1,7 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 {% if page.editorial %}
 <script src="{{ base_path }}/assets/js/project-carousel.js" defer></script>
-<script src="{{ base_path }}/assets/js/research-cloud.js" defer></script>
+<script src="{{ base_path }}/assets/js/research-cloud.js?v={{ site.time | date: '%s' }}" defer></script>
 {% endif %}
 
 {% include analytics.html %}

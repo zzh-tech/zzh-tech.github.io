@@ -9,12 +9,11 @@ redirect_from:
 ---
 
 <section class="research-intro" aria-labelledby="research-title">
-  <p class="eyebrow">Research · Shanghai Jiao Tong University</p>
   <div class="research-overview">
     <div class="research-heading">
       <h1 id="research-title"><span>Spatial</span> <span>Intelligence</span></h1>
       <div class="research-definitions">
-        <p><span>Neural Rendering</span><small>3D Gaussian Splatting</small></p>
+        <p><span>Rendering</span><small>3DGS/Diffusion/3D code</small></p>
         <p><span>Spatial Agents</span><small>Vision-Language Models</small></p>
       </div>
     </div>
